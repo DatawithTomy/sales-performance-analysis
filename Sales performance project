@@ -26,7 +26,7 @@ Tables were joined on `ProductID` and `CustomerID` to build a single sales model
 ## Dashboard Walkthrough
 
 ### Overview
-![Sales Performance Overview](assets/01-overview.jpeg)
+![Sales Performance Overview](assets/01-overview.jpg)
 
 Headline KPIs — $3.1M total revenue, $2.2M COGS, $931.9K profit, 250 total customers filterable by product category (Accessories, Electronics) and region (East, North, South, West). Supporting visuals break down revenue by year, profit by customer income level, profit by brand, monthly customer counts, and total purchases by product color.
 
